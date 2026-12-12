@@ -1,0 +1,9 @@
+{
+  "version": "2.9.1",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v2.9.1/Setup_nathakorn_auto_flow_v2.9.1.exe",
+  "notes": "อัปเดต v2.9.1: แต่งเพลง+ทำ MV AI (Suno V4 + Google Flow), คลังนางแบบ AI, พรีเซ็ตทุกโหมด, ปุ่มอัปเดตอัตโนมัติ และแก้ระบบโหลดคลิป Google Flow 4 ชั้น",
+  "sha256": "9c6c99c7ad3578f73ceb2f6c7690e9e54217003d175ae25aa78ec255fcd7e5dd",
+  "published_at": "2026-12-12T04:06:33Z",
+  "min_version": "2.0.0",
+  "sig": "M23AQJ72WyDKspPGiMI-V8g8T_SPJm1A17QTNKh_-Jy-zWxDqbFQ_ikg62JKT0RQXprBhxwzIPCbYlKcHN58Bg"
+}
