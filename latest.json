@@ -1,9 +1,9 @@
 {
-  "version": "3.0.1",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v3.0.1/Setup_nathakorn_auto_flow_v3.0.1.exe",
-  "notes": "อัปเดต v3.0.1: เพิ่มช่องทาง OpenRouter API Key ในหน้าตั้งค่า (เรียงต่อจาก Kie.ai) พร้อมระบบเลือกใช้ AI อัตโนมัติ และแก้ Console Error ครบ 0 error",
-  "sha256": "0c0ede89f779bb2d776f2366586ff60c770a5357f166b992408e7a551e7c7f3c",
-  "published_at": "2026-12-12T10:16:29Z",
+  "version": "3.1.0",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v3.1.0/Setup_nathakorn_auto_flow_v3.1.0.exe",
+  "notes": "อัปเดต v3.1.0 (Pro Stability + 4 ฟีเจอร์ใหม่): รวมศูนย์ OpenRouter ทุกโหมด, ปุ่มรีโหลด Extension 1 คลิก, สลับ Kie.ai Veo 3.1 อัตโนมัติเมื่อ Flow ล่ม, Pre-flight Check, A/B Test แตก 3-5 Hook, BGM + Auto-Ducking, ปฏิทินคิวโพสต์ + Retry และ Backup/Restore 1 คลิก",
+  "sha256": "2e25fa94a0a5a603ceabd57be20960c7f88f9d079497903b1e386d09cfe9ad3d",
+  "published_at": "2026-12-13T03:20:07Z",
   "min_version": "2.0.0",
-  "sig": "t6RqzpdUonaR0GQRFC-napvV3283Nyx8Xhbgd1O71gN6BscdkWFGk1DBAR-AvGkaDKsaE6YVySZaJu_5tLHzBA"
+  "sig": "RzyYmBIKt2VnALDlDDNZ8p-7VW6m264nLWeFT2piamxcrbdH5EOswA7lMbcB0BZgplZtc2wDjyiU3L3u08A1AQ"
 }
