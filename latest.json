@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v3.1.0/Setup_nathakorn_auto_flow_v3.1.0.exe",
-  "notes": "อัปเดต v3.1.0 (Pro Stability + 4 ฟีเจอร์ใหม่): รวมศูนย์ OpenRouter ทุกโหมด, ปุ่มรีโหลด Extension 1 คลิก, สลับ Kie.ai Veo 3.1 อัตโนมัติเมื่อ Flow ล่ม, Pre-flight Check, A/B Test แตก 3-5 Hook, BGM + Auto-Ducking, ปฏิทินคิวโพสต์ + Retry และ Backup/Restore 1 คลิก",
-  "sha256": "2e25fa94a0a5a603ceabd57be20960c7f88f9d079497903b1e386d09cfe9ad3d",
-  "published_at": "2026-12-13T03:20:07Z",
+  "version": "3.1.1",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v3.1.1/Setup_nathakorn_auto_flow_v3.1.1.exe",
+  "notes": "อัปเดต v3.1.1: แก้ Google Flow รุ่นใหม่กด Add to prompt + คลิกเปิดการ์ดคลิปอัตโนมัติ (โหลดคลิปแม่น 100%), ปรับคำพูด 8 วิให้พูดจบครบประโยคไม่ขาดคำ, และเพิ่มตัวเลือกเปิด/ปิดภาพนิ่งท้ายคลิป + ลายน้ำร้านได้อิสระ",
+  "sha256": "652d4ea9362445ac2dea22b5e58a9186b6800c60a1d2e123d19f6f6f75b44193",
+  "published_at": "2026-12-13T04:20:59Z",
   "min_version": "2.0.0",
-  "sig": "RzyYmBIKt2VnALDlDDNZ8p-7VW6m264nLWeFT2piamxcrbdH5EOswA7lMbcB0BZgplZtc2wDjyiU3L3u08A1AQ"
+  "sig": "20ja1hLQahTK6qtICL2a-eraaykKU3xf9vbcvg7mS9R9BCw-8TuOUObBOHe-3D3JIdLHXviQPFh0w4FM99dbDg"
 }
