@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v3.1.1/Setup_nathakorn_auto_flow_v3.1.1.exe",
-  "notes": "อัปเดต v3.1.1: แก้ Google Flow รุ่นใหม่กด Add to prompt + คลิกเปิดการ์ดคลิปอัตโนมัติ (โหลดคลิปแม่น 100%), ปรับคำพูด 8 วิให้พูดจบครบประโยคไม่ขาดคำ, และเพิ่มตัวเลือกเปิด/ปิดภาพนิ่งท้ายคลิป + ลายน้ำร้านได้อิสระ",
-  "sha256": "652d4ea9362445ac2dea22b5e58a9186b6800c60a1d2e123d19f6f6f75b44193",
-  "published_at": "2026-12-13T04:20:59Z",
+  "version": "4.0.0",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.0.0/Setup_nathakorn_auto_flow_v4.0.0.exe",
+  "notes": "v4.0.0: ปลดล็อกทำคลิปพร้อมกันไม่จำกัดช่อง + สุ่ม/ล็อกเลน Flow, โหมด Express/Merge, ตั้งเวลาโพสต์ล่วงหน้า 3 โหมด (ห่างขั้นต่ำ 30 นาที), ต่อฉากเนียน 2+ ฉากพร้อมสลับมุมกล้อง 35 องศา, กฎคำต้องห้าม TikTok Shop 2025-2026 แยกจากขายสินค้าเอง, ปรับ Typography ใหม่ทั้งโปรแกรม, แก้ Flow ทำงานเบื้องหลังเสถียรขึ้นและไม่ติดซ้ำฉากแรก",
+  "sha256": "7bb8c3b874a658197dce8f69a2c7a0a5111d99bea8885756b7ed1fa5001ae523",
+  "published_at": "2026-12-13T12:21:49Z",
   "min_version": "2.0.0",
-  "sig": "20ja1hLQahTK6qtICL2a-eraaykKU3xf9vbcvg7mS9R9BCw-8TuOUObBOHe-3D3JIdLHXviQPFh0w4FM99dbDg"
+  "sig": "AChWILj8I1SRTmcbHuujMeA6jxhnbijLjf8rGawqqRuqlUXP6K-1Hej_-zc1e8gPHXWCJ4fEQON7UExVCKYECg"
 }
