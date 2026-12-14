@@ -1,9 +1,9 @@
 {
-  "version": "4.0.0",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.0.0/Setup_nathakorn_auto_flow_v4.0.0.exe",
-  "notes": "v4.0.0: ปลดล็อกทำคลิปพร้อมกันไม่จำกัดช่อง + สุ่ม/ล็อกเลน Flow, โหมด Express/Merge, ตั้งเวลาโพสต์ล่วงหน้า 3 โหมด (ห่างขั้นต่ำ 30 นาที), ต่อฉากเนียน 2+ ฉากพร้อมสลับมุมกล้อง 35 องศา, กฎคำต้องห้าม TikTok Shop 2025-2026 แยกจากขายสินค้าเอง, ปรับ Typography ใหม่ทั้งโปรแกรม, แก้ Flow ทำงานเบื้องหลังเสถียรขึ้นและไม่ติดซ้ำฉากแรก",
-  "sha256": "7bb8c3b874a658197dce8f69a2c7a0a5111d99bea8885756b7ed1fa5001ae523",
-  "published_at": "2026-12-13T12:21:49Z",
+  "version": "4.0.1",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.0.1/Setup_nathakorn_auto_flow_v4.0.1.exe",
+  "notes": "v4.0.1: ระบบคำนวณพยางค์และเวลาพูดไทยพอดี 8 วิ + ปุ่มปรับเวลาพูด 1 คลิก + แถบวัดเวลาสด, ยึดข้อมูลสินค้าและคำพูดที่พิมพ์ 100% ห้าม AI แต่งสเปกมั่ว, บุคลิกพูดกระชับจริงจังมืออาชีพ 4 สไตล์ (ตัดเสียงหัวเราะและโลโก้ TikTok), แก้คำพูดซ้ำระหว่างฉากและคำลงท้ายตามเพศ, โหมด TikTok Shop เลือกช่องก่อนดึงโชว์เคส + กล่อง Popup ติ๊กดึงหลายช่องพร้อมกัน",
+  "sha256": "b0095e23bfe4908d9e8013d8d5b1a94dc2a2117f7d669f7f9db967a14785d247",
+  "published_at": "2026-12-14T03:30:40Z",
   "min_version": "2.0.0",
-  "sig": "AChWILj8I1SRTmcbHuujMeA6jxhnbijLjf8rGawqqRuqlUXP6K-1Hej_-zc1e8gPHXWCJ4fEQON7UExVCKYECg"
+  "sig": "bOHcaH56Avu1sqDqCSRElwcOnFiQ7yYa1gPaeBpuhBIUMy7R_hDzKO8vEcXFWjPPtzRptdJ_FmVo40tdRks0Dg"
 }
