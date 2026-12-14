@@ -1,9 +1,9 @@
 {
-  "version": "4.1.1",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.1.1/Setup_nathakorn_auto_flow_v4.1.1.exe",
-  "notes": "v4.1.1: โฉมใหม่ Split View ซ้ายเลือกช่อง/ขวาเลือกสินค้า+ปุ่มเปลี่ยนรูปบนทุกการ์ด • เพิ่มช่องจาก Chrome เห็นชื่อโปรไฟล์+อีเมล+ตั้งชื่อเองได้ • เซฟสูตรตั้งค่าและเซฟประจำแต่ละช่องอัตโนมัติ • ช่องปลายทางลงอัตโนมัติตามเจ้าของโชว์เคส • ตั้งเวลาโพสต์ 3 โหมด (เต็มวัน / เช้า-เที่ยง-บ่าย-ดึก / สุ่มห่าง ≥ 30 น.) • ช่องคำต้องห้ามแนบท้าย Prompt",
-  "sha256": "1c98dad56741a20665e01b6f1467fdd6baf525e0c03deb8f78d2dbf3cce213e5",
-  "published_at": "2026-12-14T05:29:58Z",
+  "version": "4.2.0",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.0/Setup_nathakorn_auto_flow_v4.2.0.exe",
+  "notes": "v4.2.0: โรงงาน TikTok Shop แยกเลนขนานเต็มระบบ + สไตล์ภาพ & ท่าโพส 24 แบบ + ปั๊มหลายคลิป/สุ่มกันซ้ำ + โพสต์สลับช่องอัตโนมัติพร้อมป้าย AI/Branded/แฮชแท็ก + ระบบ AI Vision ตรวจขนาดสินค้าจริงและภาพรวมหลายชิ้นอัตโนมัติ",
+  "sha256": "a3a791abd0632aa0bd9bb15b28bebf9be28155fb20c05ebab5e34d3c46408ecd",
+  "published_at": "2026-12-14T09:34:44Z",
   "min_version": "2.0.0",
-  "sig": "DycQLkXfgIUWsG3HUa7EBo6xfrie_PDCfy9rmC2BEpQUaDzSCKz6iIcvV-AQiQ3ZqvG-4BsUU5N5vBb8_MDqDA"
+  "sig": "LL643bExDQV1Bkbq5tPId0rAGHj1vHiELDaKTeN1jT1YMHH4SafHgv9_9tg2LadCBereMfEQ4Nsm7KZSh9aUBw"
 }
