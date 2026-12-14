@@ -1,9 +1,9 @@
 {
-  "version": "4.1.0",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.1.0/Setup_nathakorn_auto_flow_v4.1.0.exe",
-  "notes": "v4.1.0: โฉมใหม่สตูดิโอ TikTok Shop 4 ขั้นตอน (ใช้ง่ายเหมือนขายสินค้าของฉัน) • ดึงโชว์เคสไว 3 วิหลังบ้าน • แกลเลอรีเลือกรูปสินค้าในโชว์เคส • ตั้งค่าตัวละคร 1-3 คน / อายุ / สไตล์ / บุคลิกเสียง • ตัววัดเวลาพูด 8 วิสด + ปุ่มปรับพอดี 8 วิ • คุมกฎ TikTok Shop ห้ามบอกราคาและตัดเลขสต็อกดิบ 100%",
-  "sha256": "2922c182102d5b53403db0335941527e28312358bbdd5f73ca1bf0771cf6d3ac",
-  "published_at": "2026-12-14T04:08:05Z",
+  "version": "4.1.1",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.1.1/Setup_nathakorn_auto_flow_v4.1.1.exe",
+  "notes": "v4.1.1: โฉมใหม่ Split View ซ้ายเลือกช่อง/ขวาเลือกสินค้า+ปุ่มเปลี่ยนรูปบนทุกการ์ด • เพิ่มช่องจาก Chrome เห็นชื่อโปรไฟล์+อีเมล+ตั้งชื่อเองได้ • เซฟสูตรตั้งค่าและเซฟประจำแต่ละช่องอัตโนมัติ • ช่องปลายทางลงอัตโนมัติตามเจ้าของโชว์เคส • ตั้งเวลาโพสต์ 3 โหมด (เต็มวัน / เช้า-เที่ยง-บ่าย-ดึก / สุ่มห่าง ≥ 30 น.) • ช่องคำต้องห้ามแนบท้าย Prompt",
+  "sha256": "1c98dad56741a20665e01b6f1467fdd6baf525e0c03deb8f78d2dbf3cce213e5",
+  "published_at": "2026-12-14T05:29:58Z",
   "min_version": "2.0.0",
-  "sig": "UQtlodRu9jlizndnaK5KyJPLI8tNrwPFt0TC-xri4WnBzd7uAlIrcXPwUL6Fl2BqzVHTZXWBNw75kWsqBhevAw"
+  "sig": "DycQLkXfgIUWsG3HUa7EBo6xfrie_PDCfy9rmC2BEpQUaDzSCKz6iIcvV-AQiQ3ZqvG-4BsUU5N5vBb8_MDqDA"
 }
