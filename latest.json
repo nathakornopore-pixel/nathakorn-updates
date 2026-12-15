@@ -1,9 +1,9 @@
 {
-  "version": "4.2.3",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.3/Setup_nathakorn_auto_flow_v4.2.3.exe",
-  "notes": "v4.2.3 — แก้ขาดบั๊ก pythonw.exe สตาร์ทไม่ขึ้นบนเครื่องลูกค้าหลังอัปเดต (เพิ่มตัวสตาร์ท backend/run_bg_server.py ปลอดภัย 100% ปลอดอาการค้างหน้าโหลด, บูตเงียบไร้หน้าต่างดำใน 3-7 วิ และเข้าหน้าโปรแกรมทันที)",
-  "sha256": "6637eb7b154f9751a790583f66f867ac155aa89a02f33d1537b0294facab0a43",
-  "published_at": "2026-12-15T03:43:49Z",
+  "version": "4.2.4",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.4/Setup_nathakorn_auto_flow_v4.2.4.exe",
+  "notes": "v4.2.4 — แก้ปัญหา KIE API คืน internal error (เพิ่ม Auto-Fallback ข้ามโมเดล Kie.ai อัตโนมัติ Gemini 3.8 Flash -> 3 Flash -> 2.5 Flash -> 3.6 Flash + เช็กยอดเครดิตคงเหลือยืนยันคีย์ + เลิกส่ง max_tokens:5 + ตรวจจับ OpenRouter Key อัตโนมัติตั้งแต่กดทดสอบ)",
+  "sha256": "c6f35d4b2adafa7818ecfa8d16a9ce36cbfa9e80528a6c252676133ae40d67dd",
+  "published_at": "2026-12-15T03:51:29Z",
   "min_version": "2.0.0",
-  "sig": "LITNsM-pumyV_ZCZZ2cbmOABb5uqgS39_fGFOdrQMSFs7otJkWmPdkKCnyJ4ItP8JLr93gtt7gKqawSq6lThAg"
+  "sig": "s0_tBWInt6Cu7XM4-kVZZjhhxcKyBjTPEscD6eEa5cZKllauirtDVS6XlstTc4vmKjEGDWjbrU80mDcPfAqKCg"
 }
