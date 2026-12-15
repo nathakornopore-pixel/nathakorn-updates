@@ -1,9 +1,9 @@
 {
-  "version": "4.2.0",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.0/Setup_nathakorn_auto_flow_v4.2.0.exe",
-  "notes": "v4.2.0: โรงงาน TikTok Shop แยกเลนขนานเต็มระบบ + สไตล์ภาพ & ท่าโพส 24 แบบ + ปั๊มหลายคลิป/สุ่มกันซ้ำ + โพสต์สลับช่องอัตโนมัติพร้อมป้าย AI/Branded/แฮชแท็ก + ระบบ AI Vision ตรวจขนาดสินค้าจริงและภาพรวมหลายชิ้นอัตโนมัติ",
-  "sha256": "a3a791abd0632aa0bd9bb15b28bebf9be28155fb20c05ebab5e34d3c46408ecd",
-  "published_at": "2026-12-14T09:34:44Z",
+  "version": "4.2.1",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.1/Setup_nathakorn_auto_flow_v4.2.1.exe",
+  "notes": "v4.2.1 — โพสต์/ตั้งเวลา TikTok Studio + ปักตะกร้าอัตโนมัติผ่าน Chrome Profile จริง (ไม่ต้องล็อกอินซ้ำ!), ระบบสุ่มเปลี่ยนฉากอัตโนมัติไม่ซ้ำทุกคลิป (6 ฉากไทยสมจริง), AI Vision จับขนาดสินค้าจริงทุกประเภท, สุ่ม Hook 6 สไตล์, สลับรูปโชว์เคสอัตโนมัติ, เสียงมาตรฐาน -14 LUFS + พาดหัวไทยคมชัด, Nano Banana Image-First, และระบบตรวจสอบสิทธิ์ออนไลน์ Ed25519",
+  "sha256": "1dc2df9cf05a8286e721be0caacfdbbb31aa4ccdccc1af2be66f9d2e8f0b4b1b",
+  "published_at": "2026-12-15T03:13:30Z",
   "min_version": "2.0.0",
-  "sig": "LL643bExDQV1Bkbq5tPId0rAGHj1vHiELDaKTeN1jT1YMHH4SafHgv9_9tg2LadCBereMfEQ4Nsm7KZSh9aUBw"
+  "sig": "brfISkV7A8OvKvpEohxZBIGGdPr20ttl2jwhcMvd70HA3yj2Xwvjsuh0NurVm_n3XsU0XLVt_g109EL4YpkiAQ"
 }
