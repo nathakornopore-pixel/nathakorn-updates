@@ -1,9 +1,9 @@
 {
-  "version": "4.2.4",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.4/Setup_nathakorn_auto_flow_v4.2.4.exe",
-  "notes": "v4.2.4 — แก้ปัญหา KIE API คืน internal error (เพิ่ม Auto-Fallback ข้ามโมเดล Kie.ai อัตโนมัติ Gemini 3.8 Flash -> 3 Flash -> 2.5 Flash -> 3.6 Flash + เช็กยอดเครดิตคงเหลือยืนยันคีย์ + เลิกส่ง max_tokens:5 + ตรวจจับ OpenRouter Key อัตโนมัติตั้งแต่กดทดสอบ)",
-  "sha256": "c6f35d4b2adafa7818ecfa8d16a9ce36cbfa9e80528a6c252676133ae40d67dd",
-  "published_at": "2026-12-15T03:51:29Z",
+  "version": "4.2.5",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.5/Setup_nathakorn_auto_flow_v4.2.5.exe",
+  "notes": "v4.2.5 — เพิ่มป้ายตัวนับสินค้าที่เลือกสดในหน้าสินค้าโชว์เคส (เลือกแล้ว X / Y ชิ้น + รวมจำนวนคลิป + เลขลำดับ #1,#2,#3 บนการ์ดทุกใบ + ล็อกตำแหน่ง Scroll), กรองเปิดเฉพาะโปรไฟล์ Google Flow ที่มี Extension ติดตั้งแล้วเท่านั้น, ระบบ Auto-Claim เชื่อมต่อแท็บ Flow อัตโนมัติใน 1 วิ, และล้างคิวงานเก่าค้างอัตโนมัติตอนเปิดโปรแกรม + ปุ่ม 🧹 ล้างคิวค้าง 1 คลิก",
+  "sha256": "9132a6f7c830ac5346cef5f962c6668fe19289b60ac929cecab4c9088bc9c116",
+  "published_at": "2026-12-15T04:26:53Z",
   "min_version": "2.0.0",
-  "sig": "s0_tBWInt6Cu7XM4-kVZZjhhxcKyBjTPEscD6eEa5cZKllauirtDVS6XlstTc4vmKjEGDWjbrU80mDcPfAqKCg"
+  "sig": "RHwrm9tBUQNWWtRXTAbhUtkQsfGejkUX_uWjUbZpF-lweZFAYe12yCzNjlND7MwQ8iNKuHrDQ828ypsYi9gZAQ"
 }
