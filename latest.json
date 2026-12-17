@@ -1,9 +1,9 @@
 {
-  "version": "4.2.7",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.7/Setup_nathakorn_auto_flow_v4.2.7.exe",
-  "notes": "แก้โพสต์ TikTok ไม่ทำงาน (กันวัน-เวลาตั้งโพสต์ค้างในอดีต + จับคู่โปรไฟล์ Chrome อัตโนมัติ + แก้ปุ่มล่างแท็บ TikTok Shop) + แก้คำพูดเพี้ยนถาวรด้วยระบบคำอ่านไทยแท้ (Phonetic Veo) และ 12 มุมเล่าเรื่องวิเคราะห์จากรูปสินค้าจริง + ตรวจจับ Google Gemini Key ในช่อง KIE อัตโนมัติ + แก้คลิปที่ 2 เฟลบน Google Flow โฉมใหม่",
-  "sha256": "c90349b654787441cb774c3051d1b732be95f240b3bafcb2753d08ebbd802398",
-  "published_at": "2026-12-17T04:08:31Z",
+  "version": "4.2.8",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.8/Setup_nathakorn_auto_flow_v4.2.8.exe",
+  "notes": "แก้ตั้งคลิป 8 วิ (1 ฉาก) แล้วออก 16 วิ ให้ตรงตามที่เลือก 100% + แก้ Google Flow โฉมใหม่อัปโหลดรูปสินค้าซ้ำ 2 ใบ + รวมตัวแก้โพสต์ TikTok, คำพูดไทยชัดถาวร (Phonetic Veo), 12 มุมเล่าเรื่องจากรูปจริง และตรวจจับ Gemini Key อัตโนมัติครบถ้วน",
+  "sha256": "b428abf7565d3f3c59a37f96948d3509534c43b4bd9d782f260d671a9563f8c2",
+  "published_at": "2026-12-17T04:15:42Z",
   "min_version": "2.0.0",
-  "sig": "zirCwn4EhZDpWg62Y0rajQt47vDhnwnSMYy6XS0F_X5jE9SNap8PfzPbDF-l7e1I-FtgjQma_oD1XVj4oi7gAQ"
+  "sig": "FK9i63GaYU9RE3U2Jrhr5vAml970JSwbOOLCZsSKpxIO79ncSSTGfLK-eRlsvAmUWkoXrVun5hK3xgx-SWjUDQ"
 }
