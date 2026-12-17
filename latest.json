@@ -1,9 +1,9 @@
 {
-  "version": "4.2.5",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.5/Setup_nathakorn_auto_flow_v4.2.5.exe",
-  "notes": "v4.2.5 — เพิ่มป้ายตัวนับสินค้าที่เลือกสดในหน้าสินค้าโชว์เคส (เลือกแล้ว X / Y ชิ้น + รวมจำนวนคลิป + เลขลำดับ #1,#2,#3 บนการ์ดทุกใบ + ล็อกตำแหน่ง Scroll), กรองเปิดเฉพาะโปรไฟล์ Google Flow ที่มี Extension ติดตั้งแล้วเท่านั้น, ระบบ Auto-Claim เชื่อมต่อแท็บ Flow อัตโนมัติใน 1 วิ, และล้างคิวงานเก่าค้างอัตโนมัติตอนเปิดโปรแกรม + ปุ่ม 🧹 ล้างคิวค้าง 1 คลิก",
-  "sha256": "9132a6f7c830ac5346cef5f962c6668fe19289b60ac929cecab4c9088bc9c116",
-  "published_at": "2026-12-15T04:26:53Z",
+  "version": "4.2.6",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.6/Setup_nathakorn_auto_flow_v4.2.6.exe",
+  "notes": "รองรับ Google Flow โฉมใหม่ (A more powerful Flow • /video Direct Generation • Veo 3.1 Lite / Omni 1.2 Flash • เปิดโปรเจกต์ใหม่และดาวน์โหลดอัตโนมัติ แบบ Dual-Mode ใช้ได้ทั้งโฉมใหม่และโฉมเก่า) + ปรับปรุงสคริปต์ภาษาไทยให้เป็นธรรมชาติตรงหมวดสินค้าและตรงเพศผู้พูด 100%",
+  "sha256": "d05931483c21d56f7864713639aa3f30e0aa21d78a7887f9afca2d5f37b5b2ee",
+  "published_at": "2026-12-17T02:38:31Z",
   "min_version": "2.0.0",
-  "sig": "RHwrm9tBUQNWWtRXTAbhUtkQsfGejkUX_uWjUbZpF-lweZFAYe12yCzNjlND7MwQ8iNKuHrDQ828ypsYi9gZAQ"
+  "sig": "PD4dshroEVf8nQ8Ow-iD_9qyqSQwaYGtElv6cGz61UjU7z7QiDNZdhzcgNvnroRt-62YUfzcQu4LzZNj3uotAA"
 }
