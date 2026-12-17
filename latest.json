@@ -1,9 +1,9 @@
 {
-  "version": "4.2.6",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.6/Setup_nathakorn_auto_flow_v4.2.6.exe",
-  "notes": "รองรับ Google Flow โฉมใหม่ (A more powerful Flow • /video Direct Generation • Veo 3.1 Lite / Omni 1.2 Flash • เปิดโปรเจกต์ใหม่และดาวน์โหลดอัตโนมัติ แบบ Dual-Mode ใช้ได้ทั้งโฉมใหม่และโฉมเก่า) + ปรับปรุงสคริปต์ภาษาไทยให้เป็นธรรมชาติตรงหมวดสินค้าและตรงเพศผู้พูด 100%",
-  "sha256": "d05931483c21d56f7864713639aa3f30e0aa21d78a7887f9afca2d5f37b5b2ee",
-  "published_at": "2026-12-17T02:38:31Z",
+  "version": "4.2.7",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.7/Setup_nathakorn_auto_flow_v4.2.7.exe",
+  "notes": "แก้โพสต์ TikTok ไม่ทำงาน (กันวัน-เวลาตั้งโพสต์ค้างในอดีต + จับคู่โปรไฟล์ Chrome อัตโนมัติ + แก้ปุ่มล่างแท็บ TikTok Shop) + แก้คำพูดเพี้ยนถาวรด้วยระบบคำอ่านไทยแท้ (Phonetic Veo) และ 12 มุมเล่าเรื่องวิเคราะห์จากรูปสินค้าจริง + ตรวจจับ Google Gemini Key ในช่อง KIE อัตโนมัติ + แก้คลิปที่ 2 เฟลบน Google Flow โฉมใหม่",
+  "sha256": "c90349b654787441cb774c3051d1b732be95f240b3bafcb2753d08ebbd802398",
+  "published_at": "2026-12-17T04:08:31Z",
   "min_version": "2.0.0",
-  "sig": "PD4dshroEVf8nQ8Ow-iD_9qyqSQwaYGtElv6cGz61UjU7z7QiDNZdhzcgNvnroRt-62YUfzcQu4LzZNj3uotAA"
+  "sig": "zirCwn4EhZDpWg62Y0rajQt47vDhnwnSMYy6XS0F_X5jE9SNap8PfzPbDF-l7e1I-FtgjQma_oD1XVj4oi7gAQ"
 }
