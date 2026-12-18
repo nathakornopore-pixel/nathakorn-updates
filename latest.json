@@ -1,9 +1,9 @@
 {
-  "version": "4.2.18",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.18/Setup_nathakorn_auto_flow_v4.2.18.exe",
-  "notes": "v4.2.18: แก้ค้างหน้าต่าง Add link (Link type: Products -> Next) บน TikTok Studio สำหรับผู้ใช้ที่ล็อกอินช่องแบบโปรไฟล์แยก ให้กด Next -> ค้นหา Product ID -> ปักตะกร้าครบ 3 ขั้นอัตโนมัติ + ปิดหน้าต่าง Modal ค้างเสมอไม่ให้บังปุ่ม Schedule/Post (เทียบเท่าฝั่ง Extension 100%)",
-  "sha256": "75697a301b95d3b253073e14839cc3dc54a71051943a843ac633c6a8c42c942f",
-  "published_at": "2026-12-18T12:23:28Z",
+  "version": "4.2.19",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.19/Setup_nathakorn_auto_flow_v4.2.19.exe",
+  "notes": "v4.2.19: แก้ปัญหาตั้งเวลา TikTok เลื่อนเวลาแต่ไม่เลื่อนวันที่ (ใช้คลิก CDP แท้ไม่ขยับ Scroll ให้ปฏิทินหุบ + รองรับตัวเลขวันแบบ span แคบและหาช่องวันที่จากแถวเดียวกับช่องเวลา + กด Radio Schedule และรอปุ่มพร้อมกดสูงสุด 25 วิ)",
+  "sha256": "6355f922258882da27617a3f5da39108d2e79d8a49802d7257681861a246592c",
+  "published_at": "2026-12-18T12:45:43Z",
   "min_version": "2.0.0",
-  "sig": "rsX3tr368rhDYbG7qNzeDeFuKLKfrBaGF5a1h1w1NUv52b6YTywAoMbrk6Np8ZhKG_YGfLkcv507wUgpmKPTDA"
+  "sig": "ZhGeyzLge6pqciy2_PHbf1Ny5T6ucnxK3Y_ALpr6dQ0xH_9jQ7Vnj7EodetasZpELS7NnNRMTLI8vLph4gDdDw"
 }
