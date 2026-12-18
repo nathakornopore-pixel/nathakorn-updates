@@ -1,9 +1,9 @@
 {
-  "version": "4.2.14",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.14/Setup_nathakorn_auto_flow_v4.2.14.exe",
-  "notes": "v4.2.14: แก้โพสต์ตั้งเวลา TikTok ไม่สำเร็จ (ไม่พบปุ่ม Schedule) เพราะ TikTok เปลี่ยนรูปแบบวันที่เป็น '18 Dec 2026' ทำให้เลือกวันไม่ได้ + ทำคลิปหลายช่องแบบคิวกลาง แท็บ Flow ไหนว่างและเครดิตพอรับงานทันที + แท็บที่ยังไม่ล็อกอิน Google Flow พักแล้วโยนงานให้แท็บอื่นทันที + แท็บที่เฟลชั่วคราวพักแค่ 1-3 นาทีแล้วกลับมารับงานเอง",
-  "sha256": "442dfc8ecb59f9f7605b1dd5b277519243e5f54b11273d4319b24808bdecb8ec",
-  "published_at": "2026-12-18T10:03:12Z",
+  "version": "4.2.15",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.15/Setup_nathakorn_auto_flow_v4.2.15.exe",
+  "notes": "v4.2.15: รองรับ Google Flow ครบทั้ง 2 หน้าตาพร้อมกัน (ทั้งเมลล์โฉมใหม่ Agent UI และเมลล์โฉมปุ่ม Pill Library/Tools — กดสลับจาก Nano Banana Image เป็น Video · Veo 3.1 Lite / Omni 1.2 Flash 720p · 9:16 · x1 อัตโนมัติ ไม่สร้างเบิ้ล x2) + ล้างรูปแนบเก่าและกดปุ่ม Start generation ด้วยคลิก OS แท้ + แก้หน้าต่าง Chrome จิ๋ว 516x260 ให้ขยายเต็มจอ 1220x820 ไม่บังปุ่มส่ง",
+  "sha256": "2cb2b044ff8be58c278ec15b1ae2db447ceb5a56c1d308f78768692f12fe19aa",
+  "published_at": "2026-12-18T11:02:48Z",
   "min_version": "2.0.0",
-  "sig": "-7-14r1o9q-mFlq6BQ6-X969PaADI299UFUueoPn-8fw9Yq8Ba80YsUe3B00gcpUYGjbLKacAJdV72-3tn7vBQ"
+  "sig": "KDUQCjqwx4H5ZyfOf0agxk6WccFe170uEHtHMPQFGXqJY2zdVU9ZPAdc9wKKUr1zIbhkCUU3wnLqhEe8una1Dw"
 }
