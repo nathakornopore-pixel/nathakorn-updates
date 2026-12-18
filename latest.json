@@ -1,9 +1,9 @@
 {
-  "version": "4.2.11",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.11/Setup_nathakorn_auto_flow_v4.2.11.exe",
-  "notes": "v4.2.11: ระบบเช็คเครดิต Google Flow ทุกแท็บที่มี Extension อัตโนมัติ + กล่องสรุปเครดิตมุมขวาบนแยกการ์ดทีละโปรไฟล์ + คำนวณฉากคงเหลือจริงตามโมเดลและแพ็กเกจ (Veo 3.1 Lite / Omni 1.2 Flash / Fast / Quality) + วัดยอดหักเครดิตจริง + สลับหน้าแท็บอัตโนมัติเมื่อเครดิตไม่พอ (ซิงก์อีเมลซ้ำไม่สลับวน)",
-  "sha256": "03046acc706f73aa1783b6ed35dbc29b417ad15a5da359eca7640cd421c0e7b8",
-  "published_at": "2026-12-18T07:04:28Z",
+  "version": "4.2.12",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.12/Setup_nathakorn_auto_flow_v4.2.12.exe",
+  "notes": "v4.2.12: แก้ปัญหาดึงสินค้าโชว์เคส TikTok ค้าง/หมดเวลาบนเน็ตไทย (AIS/True/3BB) ด้วย IPv4-First DNS + โหลดรูปสินค้าขนาน 8 เธรด (ไวขึ้นจาก 50 วิ เหลือ ~0.15 วิ/รูป, ดึง 20 ชิ้นเสร็จใน ~10-13 วิ!) + ปลดล็อกขีดจำกัด 1024KB ส่งข้อมูล JSON ตรง + แยกเก็บสินค้าตามเจ้าของช่องอิสระไม่ทับกัน + อัปเกรดหน้าดึงทีละช่องและดึงหลายช่องพร้อมกัน (แถบสถานะสด + ปุ่มเฉพาะช่องพร้อมดึง + ติด/อัปเดต Ext 1 คลิก) + อัปเกรด Google Flow โฉมใหม่เลือกโมเดล Omni 1.2 Flash / Veo 3.1 - Lite / Nano Banana และสัดส่วน 9:16 แม่นยำ 100% + กันแท็บไม่เช็คเครดิตแย่งคิว",
+  "sha256": "f9387651d8f6158641c70a0860146a17e062634af905c573211c61ad108f19da",
+  "published_at": "2026-12-18T08:36:31Z",
   "min_version": "2.0.0",
-  "sig": "ErDUDN3YXRVIp9j_lxhYHMX1rib563eg9Ep4vcpomrK9JLzQpYkqFz7CAC64_HCG3yWigmVCeRe1OMMeJ0HTDA"
+  "sig": "YtxsrVIEb_Sg6d9PTo9_I0muAaWPs2ShW52G_9t3FbX-ydV4lzA5sRK4fIJ6nYcnJaAx8ZASI4tzaw9w7Y1NAg"
 }
