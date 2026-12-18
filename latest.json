@@ -1,9 +1,9 @@
 {
-  "version": "4.2.16",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.16/Setup_nathakorn_auto_flow_v4.2.16.exe",
-  "notes": "v4.2.16: กันตั้งเวลาโพสต์ TikTok ชนเวลาเดียวกันข้ามรอบ/ข้ามปุ่มกดบนช่องเดิม 100% (ขยับห่างอัตโนมัติ ≥35 นาที) + แก้ช่อง ท่าทางพรีเซนต์ / สไตล์ตัวละคร / ฉาก / โทนการขาย ในหน้า TikTok Shop ไม่ขึ้นให้เลือก + แก้อัปเดต 1 คลิกให้ปิดเซิร์ฟเวอร์รุ่นเก่าบนพอร์ต 8000 สนิทก่อนเริ่มเวอร์ชันใหม่ (แก้ Not Found หลังอัปเดต) + รองรับคีย์กลุ่มเทส 15 วันนับจากวันใช้งานครั้งแรกโดยไม่แสดงสถานะ/ตัวนับถอยหลัง (NTK2S-D15X)",
-  "sha256": "ddd6fd72f0286bbc50948a809420bf3c3ca625dff463fc92b76bc0af371e45e4",
-  "published_at": "2026-12-18T11:38:11Z",
+  "version": "4.2.17",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.17/Setup_nathakorn_auto_flow_v4.2.17.exe",
+  "notes": "v4.2.17: แก้โพสต์ TikTok ติดป็อปอัป Continue to post? (Content check lite) ให้กด Post now อัตโนมัติ + ตรวจยืนยันผลโพสต์จริงก่อนขึ้น โพสต์สำเร็จ (ไม่นับหลอก) + ตั้งวัน-เวลา Schedule แม่นขึ้น + แก้เครดิต Google Flow หมดไว: บังคับเลือก Veo 3.1 - Lite + x1 ทุกครั้ง (กันค้าง Omni 24 เครดิต / x2 หักเบิ้ล) พร้อมตรวจต้นทุนก่อนกดเจน + ใช้เครดิตได้ครบถึงต้นทุนจริง (Ultra 5 / Pro 10 เครดิตต่อคลิป)",
+  "sha256": "79536ad1621cdad80a4229e465eb344f874345da8a37d110958e39fb51e3db42",
+  "published_at": "2026-12-18T12:06:03Z",
   "min_version": "2.0.0",
-  "sig": "uJ2KUtkfyRnzSZPu5bE-Ize0UsT2uUDt7KzRE4ezRp5bcT22bk-drIwXEC3rIBTYi4R5Fp3YTNXBISXh0bmFDw"
+  "sig": "5Cm1CNgKNGQiiu0QtwncTOlHDgxCI282lPzmsA-62-HIdGJjkwq1CqM2ROmfM9hsAuQPskfR1Z-xtu8WlLp9Dw"
 }
