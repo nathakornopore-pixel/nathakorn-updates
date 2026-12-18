@@ -1,9 +1,9 @@
 {
-  "version": "4.2.13",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.13/Setup_nathakorn_auto_flow_v4.2.13.exe",
-  "notes": "v4.2.13: แก้คิว Google Flow ค้างเมื่อกดทำคลิปหลายช่องพร้อมกัน (ทุกเลนรับงานได้ตามปกติ) + แก้สินค้าไม่แสดงในช่องที่ชื่อมีจุด เช่น A 3 k.nathakorn / A 8 pp.shop_autopart + ตัวอย่างคิวตั้งเวลาโพสต์แสดงครบทุกช่องเมื่อใช้ทำทุกช่องพร้อมกัน",
-  "sha256": "4181cad00ad2fd900335905ef3714b1cfd810555c4ed4f487660f37f034cf286",
-  "published_at": "2026-12-18T09:42:54Z",
+  "version": "4.2.14",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.14/Setup_nathakorn_auto_flow_v4.2.14.exe",
+  "notes": "v4.2.14: แก้โพสต์ตั้งเวลา TikTok ไม่สำเร็จ (ไม่พบปุ่ม Schedule) เพราะ TikTok เปลี่ยนรูปแบบวันที่เป็น '18 Dec 2026' ทำให้เลือกวันไม่ได้ + ทำคลิปหลายช่องแบบคิวกลาง แท็บ Flow ไหนว่างและเครดิตพอรับงานทันที + แท็บที่ยังไม่ล็อกอิน Google Flow พักแล้วโยนงานให้แท็บอื่นทันที + แท็บที่เฟลชั่วคราวพักแค่ 1-3 นาทีแล้วกลับมารับงานเอง",
+  "sha256": "442dfc8ecb59f9f7605b1dd5b277519243e5f54b11273d4319b24808bdecb8ec",
+  "published_at": "2026-12-18T10:03:12Z",
   "min_version": "2.0.0",
-  "sig": "CIdk0l3UYbWn1wtzQSDt6GCXm1Ut6C4XGVKOYHpmIoxDo5-uuHBjD2XVKJpnj1L7--y0aJAJRHcbj30uMQkBBg"
+  "sig": "-7-14r1o9q-mFlq6BQ6-X969PaADI299UFUueoPn-8fw9Yq8Ba80YsUe3B00gcpUYGjbLKacAJdV72-3tn7vBQ"
 }
