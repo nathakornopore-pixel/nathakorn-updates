@@ -1,9 +1,9 @@
 {
-  "version": "4.2.17",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.17/Setup_nathakorn_auto_flow_v4.2.17.exe",
-  "notes": "v4.2.17: แก้โพสต์ TikTok ติดป็อปอัป Continue to post? (Content check lite) ให้กด Post now อัตโนมัติ + ตรวจยืนยันผลโพสต์จริงก่อนขึ้น โพสต์สำเร็จ (ไม่นับหลอก) + ตั้งวัน-เวลา Schedule แม่นขึ้น + แก้เครดิต Google Flow หมดไว: บังคับเลือก Veo 3.1 - Lite + x1 ทุกครั้ง (กันค้าง Omni 24 เครดิต / x2 หักเบิ้ล) พร้อมตรวจต้นทุนก่อนกดเจน + ใช้เครดิตได้ครบถึงต้นทุนจริง (Ultra 5 / Pro 10 เครดิตต่อคลิป)",
-  "sha256": "79536ad1621cdad80a4229e465eb344f874345da8a37d110958e39fb51e3db42",
-  "published_at": "2026-12-18T12:06:03Z",
+  "version": "4.2.18",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.18/Setup_nathakorn_auto_flow_v4.2.18.exe",
+  "notes": "v4.2.18: แก้ค้างหน้าต่าง Add link (Link type: Products -> Next) บน TikTok Studio สำหรับผู้ใช้ที่ล็อกอินช่องแบบโปรไฟล์แยก ให้กด Next -> ค้นหา Product ID -> ปักตะกร้าครบ 3 ขั้นอัตโนมัติ + ปิดหน้าต่าง Modal ค้างเสมอไม่ให้บังปุ่ม Schedule/Post (เทียบเท่าฝั่ง Extension 100%)",
+  "sha256": "75697a301b95d3b253073e14839cc3dc54a71051943a843ac633c6a8c42c942f",
+  "published_at": "2026-12-18T12:23:28Z",
   "min_version": "2.0.0",
-  "sig": "5Cm1CNgKNGQiiu0QtwncTOlHDgxCI282lPzmsA-62-HIdGJjkwq1CqM2ROmfM9hsAuQPskfR1Z-xtu8WlLp9Dw"
+  "sig": "rsX3tr368rhDYbG7qNzeDeFuKLKfrBaGF5a1h1w1NUv52b6YTywAoMbrk6Np8ZhKG_YGfLkcv507wUgpmKPTDA"
 }
