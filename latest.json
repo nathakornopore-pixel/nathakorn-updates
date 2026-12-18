@@ -1,9 +1,9 @@
 {
-  "version": "4.2.10",
-  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.10/Setup_nathakorn_auto_flow_v4.2.10.exe",
-  "notes": "v4.2.10: ดึงโชว์เคส 1 คลิกอัตโนมัติ 100% (ใส่เลขแยกทุกช่อง + กวาดข้ามหน้าครบตามจำนวน + ปิดแท็บไม่ติด Leave site?) + ปุ่มลบ/ล้างสินค้าในช่องให้ว่าง + โหมดทำคลิปทุกช่องพร้อมกัน (Round-Robin แยกจำนวน/ช่อง)",
-  "sha256": "e11c3ca9642c19859699f5b9758efc700640dc1fe4bce04782de038886b5da7a",
-  "published_at": "2026-12-17 13:06",
-  "min_version": "",
-  "sig": "xo2b7kDlt05i4eVgiHsWqTJeHdsKa6N5o9JDnpOJKtZ2J_V5psJ_MKI4BH_g_7MYNybVbmkbnroZkorQVGZeAg"
+  "version": "4.2.11",
+  "download_url": "https://github.com/nathakornopore-pixel/nathakorn-updates/releases/download/v4.2.11/Setup_nathakorn_auto_flow_v4.2.11.exe",
+  "notes": "v4.2.11: ระบบเช็คเครดิต Google Flow ทุกแท็บที่มี Extension อัตโนมัติ + กล่องสรุปเครดิตมุมขวาบนแยกการ์ดทีละโปรไฟล์ + คำนวณฉากคงเหลือจริงตามโมเดลและแพ็กเกจ (Veo 3.1 Lite / Omni 1.2 Flash / Fast / Quality) + วัดยอดหักเครดิตจริง + สลับหน้าแท็บอัตโนมัติเมื่อเครดิตไม่พอ (ซิงก์อีเมลซ้ำไม่สลับวน)",
+  "sha256": "03046acc706f73aa1783b6ed35dbc29b417ad15a5da359eca7640cd421c0e7b8",
+  "published_at": "2026-12-18T07:04:28Z",
+  "min_version": "2.0.0",
+  "sig": "ErDUDN3YXRVIp9j_lxhYHMX1rib563eg9Ep4vcpomrK9JLzQpYkqFz7CAC64_HCG3yWigmVCeRe1OMMeJ0HTDA"
 }
